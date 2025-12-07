@@ -1,0 +1,37 @@
+{
+    "Apples": {
+        "name": "Apples",
+        "quantity": 10,
+        "price": 50.0
+    },
+    "Bananas": {
+        "name": "Bananas",
+        "quantity": 20,
+        "price": 30.0
+    },
+    "Rice": {
+        "name": "Rice",
+        "quantity": 50,
+        "price": 40.0
+    },
+    "Sugar": {
+        "name": "Sugar",
+        "quantity": 25,
+        "price": 45.0
+    },
+    "Wheat": {
+        "name": "Wheat",
+        "quantity": 30,
+        "price": 35.0
+    },
+    "Biscuit": {
+        "name": "Biscuit",
+        "quantity": 45,
+        "price": 20.0
+    },
+    "Namkeens": {
+        "name": "Namkeens",
+        "quantity": 10,
+        "price": 60.0
+    }
+}
